@@ -1,0 +1,1 @@
+console.log("Welcome to my SyncSaS Full Stack Developer Internship!");
